@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Jiju ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    color:white;
+    overflow:hidden;
+
+    background:linear-gradient(
+        -45deg,
+        #ff0844,
+        #ffb199,
+        #8e2de2,
+        #4facfe,
+        #00f2fe,
+        #43e97b,
+        #f9d423,
+        #ff4e50
+    );
+
+    background-size:400% 400%;
+    animation:gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+#intro{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:yellow;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:999;
+animation:hideIntro 7s forwards;
+}
+
+.netflix{
+font-size:110px;
+font-weight:900;
+color:#E50914;
+letter-spacing:12px;
+text-shadow:0 0 40px red;
+animation:zoom 2s infinite alternate;
+}
+
+.present{
+font-size:24px;
+letter-spacing:5px;
+color:#bbb;
+margin-top:15px;
+}
+
+@keyframes zoom{
+from{transform:scale(.9);}
+to{transform:scale(1.1);}
+}
+
+@keyframes hideIntro{
+0%,80%{opacity:1;visibility:visible;}
+100%{opacity:0;visibility:hidden;}
+}
+
+.main{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to top,#cf0d78,#19f637,#c51212);
+opacity:0;
+animation:showMain 2s forwards;
+animation-delay:6.8s;
+}  
+
+@keyframes showMain{
+to{
+opacity:1;
+}
+}
+
+.card{
+width:90%;
+max-width:1000px;
+text-align:center;
+}
+
+.title{
+font-size:60px;
+font-weight:900;
+color:#E50914;
+margin-bottom:10px;
+}
+
+.subtitle{
+font-size:28px;
+margin-bottom:30px;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.gallery img{
+width:280px;
+height:370px;
+object-fit:cover;
+border-radius:18px;
+border:4px solid #E50914;
+box-shadow:0 0 30px rgba(229,9,20,.7);
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.07);
+box-shadow:0 0 60px red;
+}
+
+.message{
+max-width:750px;
+margin:auto;
+font-size:22px;
+line-height:1.8;
+color:#ddd;
+}
+
+.message span{
+color:#ff3d3d;
+font-weight:bold;
+}
+
+.footer{
+margin-top:40px;
+font-size:22px;
+color:white;
+}
+
+button{
+margin-top:30px;
+padding:15px 45px;
+font-size:20px;
+background:#E50914;
+color:white;
+border:none;
+border-radius:40px;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+background:white;
+color:#E50914;
+}
+
+.confetti{
+position:absolute;
+width:8px;
+height:18px;
+background:red;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px) rotate(0);
+opacity:1;
+}
+100%{
+transform:translateY(120vh) rotate(720deg);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="intro">
+<div class="netflix">NETFLIX</div>
+<div class="present">PRESENTS</div>
+</div>
+
+<div class="main">
+
+<div class="card">
+
+<div class="title">🎂 HAPPY BIRTHDAY 🎂</div>
+
+<div class="subtitle">
+To Our Superstar <b>JIJU ❤️</b>
+</div>
+
+<div class="gallery">
+<img src="jiju1.jpg">
+<img src="jiju2.jpg">
+</div>
+
+<div class="message">
+
+Every family has a hero...
+
+Every story has a legend...
+
+And ours is <span>YOU.</span>
+
+<br><br>
+
+May your life always be filled with happiness,
+success, love, laughter and endless blessings.
+
+<br><br>
+
+Thank you for always bringing smiles to everyone.
+
+Today is your day...
+Enjoy every moment!
+
+🎉 Happy Birthday Jiju ❤️ 🎉
+
+</div>
+
+<button onclick="alert('🎂 Happy Birthday Jiju ❤️\\nHave an Amazing Year!')">
+🎁 Celebrate
+</button>
+
+<div class="footer">
+Made with ❤️ Especially For You
+</div>
+
+</div>
+
+</div>
+
+<script>
+for(let i=0;i<80;i++){
+let c=document.createElement("div");
+c.className="confetti";
+c.style.left=Math.random()*100+"vw";
+c.style.animationDuration=(3+Math.random()*4)+"s";
+c.style.animationDelay=Math.random()*5+"s";
+c.style.background=["red","yellow","cyan","white","pink","orange"][Math.floor(Math.random()*6)];
+document.body.appendChild(c);
+}
+</script>
+
+</body>
+</html>
